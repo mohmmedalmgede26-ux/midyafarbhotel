@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فندق مضياف العرب | إب</title>
+    <style>
+        /* إعادة ضبط وتنسيقات عامة */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fcfbf7;
+            color: #333;
+        }
+
+        /* الهيدر والقائمة */
+        header {
+            background-color: #1e3f20; /* لون أخضر داكن مستوحى من طبيعة إب */
+            color: #fff;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        header .logo h1 {
+            font-size: 24px;
+            color: #d4af37; /* لون ذهبي يعبر عن الضيافة */
+        }
+
+        header nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-right: 20px;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        header nav a:hover {
+            color: #d4af37;
+        }
+
+        /* قسم الترحيب الرئيسي (Hero Section) */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3') no-repeat center center/cover;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            padding: 0 20px;
+        }
+
+        .hero h2 {
+            font-size: 45px;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            max-width: 600px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.6);
+        }
+
+        .btn-booking {
+            background-color: #d4af37;
+            color: #1e3f20;
+            padding: 12px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .btn-booking:hover {
+            background-color: #fff;
+            color: #1e3f20;
+        }
+
+        /* قسم مميزات الفندق */
+        .features {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .features h3 {
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: #1e3f20;
+        }
+
+        .features-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            width: 300px;
+            border-top: 4px solid #d4af37;
+        }
+
+        .feature-card h4 {
+            font-size: 20px;
+            color: #1e3f20;
+            margin-bottom: 15px;
+        }
+
+        .feature-card p {
+            font-size: 15px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* الفوتر (تذييل الصفحة) */
+        footer {
+            background-color: #111;
+            color: #ccc;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            margin-top: 40px;
+        }
+
+        /* توافق الشاشات الصغيرة */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px;
+            }
+            .hero h2 {
+                font-size: 32px;
+            }
+            .hero p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الهيدر -->
+    <header>
+        <div class="logo">
+            <h1>فندق مضياف العرب</h1>
+        </div>
+        <nav>
+            <a href="#">الرئيسية</a>
+            <a href="#">الغرف</a>
+            <a href="#">المرافق</a>
+            <a href="#">عن الفندق</a>
+            <a href="#">اتصل بنا</a>
+        </nav>
+    </header>
+
+    <!-- واجهة الترحيب -->
+    <section class="hero">
+        <h2>أهلاً بكم في قلب اللواء الأخضر</h2>
+        <p>عش تجربة فندقية فاخرة تجمع بين أصالة الضيافة العربية وإطلالات مدينة إب الساحرة.</p>
+        <a href="#" class="btn-booking">احجز إقامتك الآن</a>
+    </section>
+
+    <!-- الميزات والخدمات -->
+    <section class="features">
+        <h3>لماذا تختار فندق مضياف العرب؟</h3>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h4>إطلالات ساحرة</h4>
+                <p>تتميز غرفنا بإطلالات مباشرة على جبال ووديان مدينة إب الخضراء الخلابة.</p>
+            </div>
+            <div class="feature-card">
+                <h4>كرم الضيافة</h4>
+                <p>طاقم عمل محترف جاهز لخدمتكم على مدار 24 ساعة لضمان راحة تامة كأنكم في منزلكم.</p>
+            </div>
+            <div class="feature-card">
+                <h4>مأكولات أصيلة</h4>
+                <p>تذوق أشهر الأطباق اليمنية التقليدية والمأكولات العالمية في مطعمنا الفاخر.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+        <p>&copy; 2026 فندق مضياف العرب - مدينة إب، اليمن. جميع الحقوق محفوظة.</p>
+    </footer>
+
+</body>
+</html>
